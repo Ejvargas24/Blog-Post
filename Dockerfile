@@ -1,4 +1,4 @@
-From node:20 AS build
+FROM node:20 AS build
 ARG VITE_BACKEND_URL=https://zany-zebra-x7qppwvq7952p44q-3001.app.github.dev/api/v1
 WORKDIR /build
 COPY package.json .
